@@ -1,0 +1,13 @@
+<svg width="240" height="70" viewBox="0 0 240 70" xmlns="http://www.w3.org/2000/svg">
+  <g fill="#1A1A1A">
+    <text x="120" y="22" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="300" letter-spacing="2">
+      M
+    </text>
+
+    <line x1="105" y1="30" x2="135" y2="30" stroke="#B7A89A" stroke-width="1"></line>
+
+    <text x="120" y="52" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="300" letter-spacing="8">
+      MINI SHOP
+    </text>
+  </g>
+</svg>
