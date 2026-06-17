@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabaseClient";
+import { Suspense } from "react";
 import ProductFilters from "@/components/ProductFilters";
 
 export default async function ProductsPage() {
@@ -28,7 +29,15 @@ export default async function ProductsPage() {
         </p>
       </section>
 
-      <ProductFilters products={products} />
+      <Suspense
+        fallback={
+          <p className="text-center text-stone-600 py-20">
+            Loading products...
+          </p>
+        }
+      >
+        <ProductFilters products={products} />
+      </Suspense>
     </div>
   );
 }
